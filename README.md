@@ -1,5 +1,11 @@
-## Hi there 👋
+## Hi there, I'm Wojtek 👋
 
+
+I'm an Electronics and Telecommunications student at AGH University of Krakow, focusing on **embedded systems, low-level programming, and hardware-software integration**.
+
+- 🔧 **Working with:** C, C++, STM32 (HAL & bare-metal)
+- 🚀 **Current focus:** Building real-time finite state machine on microcontroller and writing clean code
+- 🎯 **Goal:** Improve my skills at embedded programming, creating more STM32 based projects and learn PCB design
 <!--
 **W0jtekJ/W0jtekJ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
